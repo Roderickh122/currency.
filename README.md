@@ -1,2 +1,2 @@
-# currency.
+# currency.py
 currency classes
